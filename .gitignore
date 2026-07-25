@@ -1,0 +1,25 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Environment
+.env
+.env.*
+
+# Local data
+*.sqlite3
+db.sqlite3
+*.db
+
+# Uploads
+media/uploads/
+media/profile_pics/
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
