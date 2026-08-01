@@ -70,11 +70,11 @@ The app was built as a FastAPI learning project with a modular structure:
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
-cd fastapi-learning
+git clone https://github.com/PeterSiawish/fastapi-blog-app
+cd fastapi-blog-app
 ```
 
-### 2. Create and activate a virtual environment
+### 2. Create and activate a virtual environment (Linux)
 
 ```bash
 python -m venv .venv
@@ -93,8 +93,6 @@ Create a `.env` file in the project root with the following values:
 
 ```env
 SECRET_KEY=replace-this-with-a-long-random-secret
-ALGORITHM=HS256
-ACCESS_TOKEN_EXPIRE_MINUTES=30
 ```
 
 ### 5. Run the application
@@ -105,8 +103,8 @@ fastapi run main.py
 
 Then open your browser at:
 
-- http://0.0.0.0:8000
-- http://0.0.0.0:8000/docs
+- http://127.0.0.1:8000
+- http://127.0.0.1:8000/docs
 
 ## Database behavior
 
